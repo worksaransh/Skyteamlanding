@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sky Team Travel | Cheap Flights Canada to India</title>
+  <meta name="description" content="Cheap flights from Canada to India. Call Sky Team Travel now for instant booking, best prices, and limited-time flight deals." />
+  <style>
+    :root {
+      --blue: #0b4ea2;
+      --blue-dark: #083978;
+      --red: #d9222a;
+      --white: #ffffff;
+      --text: #16334f;
+      --muted: #5f7287;
+      --bg: #f5f9ff;
+      --shadow: 0 10px 25px rgba(11, 78, 162, 0.12);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.4;
+      scroll-behavior: smooth;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(1100px, 92%);
+      margin-inline: auto;
+    }
+
+    .hero {
+      padding: 22px 0 28px;
+      background: linear-gradient(170deg, #eff5ff 0%, #ffffff 60%);
+      border-bottom: 1px solid #d9e7ff;
+    }
+
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--blue);
+      letter-spacing: .2px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 6vw, 2.75rem);
+      line-height: 1.16;
+      color: #052e66;
+    }
+
+    .subhead {
+      margin: 12px 0 0;
+      font-size: 1rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .price-box {
+      margin-top: 16px;
+      background: #fff;
+      border: 2px solid #d7e7ff;
+      border-left: 6px solid var(--red);
+      border-radius: var(--radius);
+      padding: 14px;
+      font-weight: 800;
+      color: var(--blue-dark);
+      box-shadow: var(--shadow);
+    }
+
+    .cta {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      margin-top: 14px;
+      padding: 14px 18px;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: transform .15s ease, box-shadow .2s ease;
+    }
+
+    .cta:active { transform: translateY(1px); }
+
+    .cta-main {
+      background: var(--red);
+      color: var(--white);
+      box-shadow: 0 12px 20px rgba(217, 34, 42, 0.3);
+    }
+
+    .cta-main:hover { box-shadow: 0 14px 24px rgba(217, 34, 42, 0.38); }
+
+    .cta-sub {
+      margin-top: 9px;
+      background: #fff;
+      color: var(--blue);
+      border: 1px solid #bfd7ff;
+      font-size: .96rem;
+    }
+
+    .timer-box {
+      margin-top: 14px;
+      background: #fff5f5;
+      color: #7f1519;
+      border: 1px solid #ffc2c5;
+      border-radius: var(--radius);
+      padding: 12px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .logos, .badges {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      background: white;
+      border: 1px solid #d7e7ff;
+      color: #25476a;
+      padding: 8px 10px;
+      border-radius: 999px;
+      font-size: .85rem;
+      font-weight: 700;
+    }
+
+    section { padding: 26px 0; }
+
+    h2 {
+      margin: 0 0 14px;
+      color: #062c5f;
+      font-size: clamp(1.25rem, 5vw, 2rem);
+      line-height: 1.2;
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .benefits {
+      grid-template-columns: 1fr;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #dce9ff;
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: 0 8px 20px rgba(9, 65, 136, 0.06);
+    }
+
+    .icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #e8f1ff;
+      color: var(--blue-dark);
+      font-size: 1.1rem;
+      margin-bottom: 9px;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1rem;
+      color: #11355d;
+    }
+
+    .card p {
+      margin: 6px 0 0;
+      color: #5b6f85;
+      font-size: .92rem;
+    }
+
+    .deals .deal {
+      display: grid;
+      gap: 9px;
+      background: #fff;
+      border: 1px solid #dce9ff;
+      border-radius: var(--radius);
+      padding: 13px;
+    }
+
+    .route {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      color: #12385f;
+    }
+
+    .tag {
+      font-size: .75rem;
+      font-weight: 800;
+      color: #8a1319;
+      background: #ffecef;
+      border: 1px solid #ffd0d4;
+      border-radius: 999px;
+      padding: 3px 8px;
+      width: fit-content;
+    }
+
+    .rating-wrap {
+      display: grid;
+      gap: 10px;
+    }
+
+    .stat {
+      background: #f1f7ff;
+      border: 1px solid #d7e7ff;
+      border-radius: var(--radius);
+      padding: 12px;
+      font-weight: 800;
+      color: #0e3b75;
+    }
+
+    blockquote {
+      margin: 0;
+      padding: 12px;
+      border-left: 4px solid var(--blue);
+      background: white;
+      border-radius: 10px;
+      color: #284c70;
+      font-style: italic;
+    }
+
+    .steps {
+      counter-reset: step;
+      display: grid;
+      gap: 10px;
+    }
+
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #fff;
+      border: 1px solid #d9e8ff;
+      border-radius: 10px;
+      padding: 11px 12px;
+      font-weight: 700;
+      color: #0f345e;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--blue);
+      color: #fff;
+      font-size: .85rem;
+      flex-shrink: 0;
+    }
+
+    .final-cta {
+      background: linear-gradient(180deg, #0d4f9f 0%, #083978 100%);
+      color: white;
+      text-align: center;
+      border-radius: var(--radius);
+      padding: 20px 14px;
+    }
+
+    .final-cta h2 { color: white; margin-bottom: 10px; }
+
+    .final-cta p { margin: 8px 0 0; opacity: .95; }
+
+    footer {
+      padding: 24px 0 90px;
+      text-align: center;
+      color: #5e728a;
+      font-size: .9rem;
+    }
+
+    .sticky-call {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: #062d62;
+      border-top: 3px solid var(--red);
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      z-index: 1000;
+      box-shadow: 0 -8px 18px rgba(0, 0, 0, 0.2);
+    }
+
+    .sticky-call a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 10px;
+      border-radius: 999px;
+      background: var(--red);
+      color: white;
+      text-decoration: none;
+      font-size: 1.03rem;
+      font-weight: 800;
+    }
+
+    @media (min-width: 760px) {
+      .hero { padding-top: 30px; }
+      .benefits { grid-template-columns: repeat(2, 1fr); }
+      .deals { grid-template-columns: repeat(2, 1fr); }
+      .rating-wrap { grid-template-columns: repeat(2, 1fr); }
+      .cta { width: fit-content; min-width: 320px; }
+      .final-cta { padding: 28px; }
+      footer { padding-bottom: 24px; }
+      .sticky-call { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="brand">Sky Team Travel</div>
+      <h1>Cheap Flights from Canada to India – Call Now &amp; Save Big!</h1>
+      <p class="subhead">Direct Flights | 2 PCS Baggage Included | Limited Time Deals</p>
+
+      <div class="price-box">Flights from $899 One Way (Vancouver to Delhi)</div>
+
+      <a class="cta cta-main" href="tel:+17783122390" aria-label="Call Sky Team Travel now">📞 CALL NOW +1 (778) 312-2390</a>
+      <a class="cta cta-sub" href="tel:+17783122390" aria-label="Talk to travel expert instantly">Talk to Travel Expert Instantly</a>
+
+      <div class="timer-box" aria-live="polite">
+        Deal expires in: <span id="countdown">--:--:--</span>
+      </div>
+
+      <div class="logos" aria-label="Supported airlines">
+        <span class="chip">Air India</span>
+        <span class="chip">Air Canada</span>
+        <span class="chip">Emirates</span>
+        <span class="chip">Qatar Airways</span>
+      </div>
+
+      <div class="badges" aria-label="Trust indicators">
+        <span class="chip">✅ 1000+ Happy Travelers</span>
+        <span class="chip">✅ 24/7 Real Agents</span>
+        <span class="chip">✅ Instant Phone Booking</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h2>Why Call Us</h2>
+        <div class="grid benefits">
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Instant Booking Confirmation</h3>
+            <p>Your ticket is confirmed quickly during the same call.</p>
+          </article>
+          <article class="card">
+            <div class="icon">💰</div>
+            <h3>Best Price Guarantee</h3>
+            <p>We find the most competitive fares for Canada–India routes.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🛫</div>
+            <h3>Direct Flight Options</h3>
+            <p>Get non-stop and fastest-connection options in minutes.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🧳</div>
+            <h3>2 PCS Baggage Included</h3>
+            <p>We prioritize fares with baggage-friendly benefits.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Hot Deals – Call Now to Book</h2>
+        <div class="grid deals">
+          <article class="deal">
+            <div class="route"><span>Vancouver → Delhi</span><span>$899</span></div>
+            <span class="tag">Limited Seats</span>
+            <a class="cta cta-main" href="tel:+17783122390">Call Now to Book</a>
+          </article>
+          <article class="deal">
+            <div class="route"><span>Toronto → Delhi</span><span>$999</span></div>
+            <span class="tag">Limited Seats</span>
+            <a class="cta cta-main" href="tel:+17783122390">Call Now to Book</a>
+          </article>
+          <article class="deal">
+            <div class="route"><span>Montreal → Mumbai</span><span>$1049</span></div>
+            <span class="tag">Limited Seats</span>
+            <a class="cta cta-main" href="tel:+17783122390">Call Now to Book</a>
+          </article>
+          <article class="deal">
+            <div class="route"><span>Calgary → Delhi</span><span>$979</span></div>
+            <span class="tag">Limited Seats</span>
+            <a class="cta cta-main" href="tel:+17783122390">Call Now to Book</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Trusted by Travelers Across Canada</h2>
+        <div class="rating-wrap">
+          <div class="stat">4.8⭐ Rating</div>
+          <div class="stat">5000+ Tickets Booked</div>
+          <blockquote>“Best price and quick service!”</blockquote>
+          <blockquote>“Got my ticket in 10 minutes on call!”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>How It Works</h2>
+        <div class="steps">
+          <div class="step">Call Us</div>
+          <div class="step">Get Best Deal</div>
+          <div class="step">Book Instantly</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container final-cta">
+        <h2>Seats Filling Fast – Don’t Miss This Deal</h2>
+        <a class="cta cta-main" href="tel:+17783122390">📞 Call Now +1 (778) 312-2390</a>
+        <p>Available 24/7 – Speak to a Real Agent</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Phone:</strong> <a href="tel:+17783122390">+1 (778) 312-2390</a></p>
+      <p><strong>Website:</strong> <a href="https://skyteamtravel.ca" target="_blank" rel="noopener">skyteamtravel.ca</a></p>
+      <p>Trusted Travel Experts for Canada to India Routes</p>
+    </div>
+  </footer>
+
+  <div class="sticky-call" role="region" aria-label="Sticky mobile call bar">
+    <a href="tel:+17783122390">📞 Call Now +1 (778) 312-2390</a>
+  </div>
+
+  <script>
+    (function () {
+      var countdownEl = document.getElementById('countdown');
+      if (!countdownEl) return;
+
+      var target = Date.now() + (2 * 60 * 60 + 37 * 60) * 1000;
+
+      function pad(n) { return String(n).padStart(2, '0'); }
+
+      function tick() {
+        var diff = target - Date.now();
+        if (diff <= 0) {
+          target = Date.now() + (2 * 60 * 60 + 37 * 60) * 1000;
+          diff = target - Date.now();
+        }
+
+        var totalSec = Math.floor(diff / 1000);
+        var hours = Math.floor(totalSec / 3600);
+        var mins = Math.floor((totalSec % 3600) / 60);
+        var secs = totalSec % 60;
+
+        countdownEl.textContent = pad(hours) + ':' + pad(mins) + ':' + pad(secs);
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    }());
+  </script>
+</body>
+</html>
